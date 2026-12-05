@@ -77,6 +77,7 @@ class HussainHaider:
 | 6 | 🎲 **Ludo Strike** | Classic Ludo · 2-4 players · animated 3D dice | HTML5, CSS3, JS | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-8e2de2?style=flat-square&labelColor=0a0a1a)](https://ludo-strike-project.vercel.app/) |
 | 7 | 🎬 **FlixNexus** | Movie discovery · smart recommendations · trailers | React, TypeScript, Vite | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-E50914?style=flat-square&labelColor=0a0a1a)](https://flix-nexus.vercel.app/) |
 | 8 | 🍔 **Malang Smash** | Live cart · reviews · WhatsApp ordering | React, TypeScript, Supabase | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-e8462d?style=flat-square&labelColor=0a0a1a)](https://malang-smash.vercel.app/) |
+| 9 | 📱 **Phone Storage Cleaner** | Clean, organize & free up phone storage | React, TypeScript, Vite | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-22c55e?style=flat-square&labelColor=0a0a1a)](https://phonestoragecleaner.vercel.app/) |
 
 </div>
 
