@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a name="noop"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=00E5FF&background=020420FF&center=true&vCenter=true&width=900&height=56&lines=AI+Developer+%7C+ML+Engineer+%7C+Android+Developer;PyTorch+%7C+Next.js+%7C+React+Native+%7C+Claude+API;7%2B+Live+AI%2FWeb+Projects;Deep+Learning+%7C+Computer+Vision+%7C+NLP;BS+Artificial+Intelligence+%40+UMT+Lahore;Open+to+Internships+%26+Collaborations" alt="Typing SVG" /></a>
+  <a name="noop"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=00E5FF&background=020420FF&center=true&vCenter=true&width=900&height=56&lines=AI+Developer+%7C+ML+Engineer+%7C+Android+Developer;PyTorch+%7C+Next.js+%7C+Android+%7C+React+Native+%7C+Claude+API;7%2B+Live+AI%2FWeb+Projects;Deep+Learning+%7C+Computer+Vision+%7C+NLP;BS+Artificial+Intelligence+%40+UMT+Lahore;Open+to+Internships+%26+Collaborations" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@ class HussainHaider:
     education  = "BS Artificial Intelligence @ UMT Lahore (2024 - 2028)"
     location   = "Lahore, Punjab, Pakistan"
     languages  = ["Python", "TypeScript", "JavaScript", "C++", "Kotlin"]
-    frameworks = ["PyTorch", "Next.js", "FastAPI", "React Native"]
+    frameworks = ["PyTorch", "Next.js", "FastAPI", "Android (Kotlin)", "React Native"]
     ai_apis    = ["Claude API", "GPT-4", "Gemini", "Groq"]
     deployed   = "7+ live projects"
     passion    = "Turning AI research into production-ready tools"
