@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a name="noop"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=00E5FF&background=020420FF&center=true&vCenter=true&width=900&height=56&lines=AI+Developer+%7C+ML+Engineer+%7C+Builder;PyTorch+%7C+Next.js+%7C+Claude+API;7%2B+Live+AI%2FWeb+Projects;Deep+Learning+%7C+Computer+Vision+%7C+NLP;BS+Artificial+Intelligence+%40+UMT+Lahore;Open+to+Internships+%26+Collaborations" alt="Typing SVG" /></a>
+  <a name="noop"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=00E5FF&background=020420FF&center=true&vCenter=true&width=900&height=56&lines=AI+Developer+%7C+ML+Engineer+%7C+Mobile+App+Developer;PyTorch+%7C+Next.js+%7C+React+Native+%7C+Claude+API;7%2B+Live+AI%2FWeb+Projects;Deep+Learning+%7C+Computer+Vision+%7C+NLP;BS+Artificial+Intelligence+%40+UMT+Lahore;Open+to+Internships+%26+Collaborations" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 [![linkedin](https://img.shields.io/badge/LINKEDIN-Hussain%20Haider-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020420)](https://www.linkedin.com/in/hussain-haider-012111301)
 [![email](https://img.shields.io/badge/EMAIL%20ME-8a4dff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020420)](https://mail.google.com/mail/?view=cm&fs=1&to=hussainhaider0204@gmail.com&su=Hello%20Hussain)
 
-<a name="noop"><img src="https://skillicons.dev/icons?i=python,pytorch,typescript,javascript,cpp,nextjs,fastapi,git,github,vscode,react,tailwind&theme=dark&perline=12" alt="skills" /></a>
+<a name="noop"><img src="https://skillicons.dev/icons?i=python,pytorch,typescript,javascript,cpp,kotlin,nextjs,fastapi,react,androidstudio,git,github,vscode,tailwind&theme=dark&perline=14" alt="skills" /></a>
 
 <a name="noop"><img src="https://img.shields.io/badge/All%20Projects-All%20Rights%20Reserved-DC2626?style=for-the-badge&labelColor=020420" alt="License" /></a>
 
@@ -35,11 +35,11 @@
 
 ```python
 class HussainHaider:
-    role       = ["AI Developer", "ML Engineer", "Builder & Deployer"]
+    role       = ["AI Developer", "ML Engineer", "Mobile App Developer", "Builder & Deployer"]
     education  = "BS Artificial Intelligence @ UMT Lahore (2024 - 2028)"
     location   = "Lahore, Punjab, Pakistan"
-    languages  = ["Python", "TypeScript", "JavaScript", "C++"]
-    frameworks = ["PyTorch", "Next.js", "FastAPI"]
+    languages  = ["Python", "TypeScript", "JavaScript", "C++", "Kotlin"]
+    frameworks = ["PyTorch", "Next.js", "FastAPI", "React Native"]
     ai_apis    = ["Claude API", "GPT-4", "Gemini", "Groq"]
     deployed   = "7+ live projects"
     passion    = "Turning AI research into production-ready tools"
