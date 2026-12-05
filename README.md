@@ -117,7 +117,7 @@ class HussainHaider:
 <br/>
 
 <a name="noop"><img src="https://img.shields.io/badge/LIVE%20PROJECTS-7%2B-e040fb?style=for-the-badge&labelColor=020420" alt="Projects" /></a>
-<a name="noop"><img src="https://img.shields.io/badge/TOP%20LANGUAGES-Python%20%C2%B7%20TS%20%C2%B7%20JS%20%C2%B7%20C%2B%2B-00e5ff?style=for-the-badge&labelColor=020420" alt="Languages" /></a>
+<a name="noop"><img src="https://img.shields.io/badge/TOP%20LANGUAGES-Python%20%C2%B7%20TS%20%C2%B7%20JS%20%C2%B7%20C%2B%2B%20%C2%B7%20Kotlin-00e5ff?style=for-the-badge&labelColor=020420" alt="Languages" /></a>
 <a name="noop"><img src="https://img.shields.io/badge/EDUCATION-BS%20AI%20%40%20UMT-8a4dff?style=for-the-badge&labelColor=020420" alt="Education" /></a>
 <a name="noop"><img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Internships%20%26%20Collab-00ff88?style=for-the-badge&labelColor=020420" alt="Open" /></a>
 
