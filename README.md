@@ -169,13 +169,13 @@ class HussainHaider:
 
 **© Hussain Haider · All rights reserved**
 
-</div>
-
 This profile is shared for **portfolio and demo purposes only**
 
 Do not copy, modify or reuse without **written permission**
 
 For permission, contact me:
+
+</div>
 
 <div align="center">
 
