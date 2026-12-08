@@ -167,17 +167,15 @@ class HussainHaider:
 
 <div align="center">
 
-**All Rights Reserved © 2026 Hussain Haider**
+**© Hussain Haider · All rights reserved**
 
 </div>
 
-This profile and every project listed above — including source code, ideas, designs, trained models, and documentation across all of Hussain Haider's repositories — is made publicly visible **for portfolio and demonstration purposes only**.
+This profile is shared for **portfolio and demo purposes only**
 
-**No part of any linked repository may be copied, modified, distributed, sublicensed, or used** — in whole or in part, for personal, educational, or commercial purposes — without explicit prior written permission from the author.
+Do not copy, modify or reuse without **written permission**
 
-Forking or cloning any of these repositories does **not** grant any rights to use, reproduce, or redistribute their contents.
-
-If you are interested in using any part of this work, please contact directly for permission:
+For permission, contact me:
 
 <div align="center">
 
