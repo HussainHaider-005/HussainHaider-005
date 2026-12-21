@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a name="noop"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=00E5FF&background=020420FF&center=true&vCenter=true&width=900&height=56&lines=AI+Developer+%7C+ML+Engineer+%7C+Android+Developer;PyTorch+%7C+Next.js+%7C+Android+%7C+React+Native+%7C+Claude+API;7%2B+Live+AI%2FWeb+Projects;Deep+Learning+%7C+Computer+Vision+%7C+NLP;BS+Artificial+Intelligence+%40+UMT+Lahore;Open+to+Internships+%26+Collaborations" alt="Typing SVG" /></a>
+  <a name="noop"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=00E5FF&background=020420FF&center=true&vCenter=true&width=900&height=56&lines=AI+Developer+%7C+ML+Engineer+%7C+Android+Developer;PyTorch+%7C+Next.js+%7C+Android+%7C+React+Native+%7C+Claude+API;10%2B+Live+AI%2FWeb+Projects;Deep+Learning+%7C+Computer+Vision+%7C+NLP;BS+Artificial+Intelligence+%40+UMT+Lahore;Open+to+Internships+%26+Collaborations" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@ class HussainHaider:
     languages  = ["Python", "TypeScript", "JavaScript", "C++", "Kotlin"]
     frameworks = ["PyTorch", "Next.js", "FastAPI", "Android (Kotlin)", "React Native"]
     ai_apis    = ["Claude API", "GPT-4", "Gemini", "Groq"]
-    deployed   = "7+ live projects"
+    deployed   = "10+ live projects"
     passion    = "Turning AI research into production-ready tools"
     status     = "Open to Internships & Collaborations"
 
@@ -78,6 +78,8 @@ class HussainHaider:
 | 7 | 🎬 **FlixNexus** | Movie discovery · smart recommendations · trailers | React, TypeScript, Vite | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-E50914?style=flat-square&labelColor=0a0a1a)](https://flix-nexus.vercel.app/) |
 | 8 | 🍔 **Malang Smash** | Live cart · reviews · WhatsApp ordering | React, TypeScript, Supabase | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-e8462d?style=flat-square&labelColor=0a0a1a)](https://malang-smash.vercel.app/) |
 | 9 | 📱 **Phone Storage Cleaner** | Clean, organize & free up phone storage | React, TypeScript, Vite | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-22c55e?style=flat-square&labelColor=0a0a1a)](https://phonestoragecleaner.vercel.app/) |
+| 10 | 🚪 **Escape the Internet** | 3-level browser escape room · 5-minute timer across levels · touch & keyboard support | HTML, CSS, JS | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-f43f5e?style=flat-square&labelColor=0a0a1a)](https://escape-internet.netlify.app/) |
+| 11 | 💊 **CureLedger** | Pharmaceutical batch tracking · supply-chain custody history verification | Web App | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-0ea5e9?style=flat-square&labelColor=0a0a1a)](https://ledger-cure.vercel.app/) |
 
 </div>
 
@@ -89,6 +91,7 @@ class HussainHaider:
 
 | Certification / Achievement | Source |
 |---|---|
+| 🤖 Machine Learning — Technoverse 5.0 (Certificate of Participation, 27-28 Nov 2026) | ACM CUI Lahore · COMSATS University Islamabad, Lahore Campus |
 | 🖥️ AWS, Cloud Computing & AI Applications Workshop | UMT Lahore |
 | 🤖 Microsoft Copilot & Emerging Trends Workshop | UMT Lahore |
 | 🚀 AI-Powered Learning Workshop — Exploring Future Technologies | UMT Lahore |
@@ -116,7 +119,7 @@ class HussainHaider:
 
 <br/>
 
-<a name="noop"><img src="https://img.shields.io/badge/LIVE%20PROJECTS-7%2B-e040fb?style=for-the-badge&labelColor=020420" alt="Projects" /></a>
+<a name="noop"><img src="https://img.shields.io/badge/LIVE%20PROJECTS-10%2B-e040fb?style=for-the-badge&labelColor=020420" alt="Projects" /></a>
 <a name="noop"><img src="https://img.shields.io/badge/TOP%20LANGUAGES-Python%20%C2%B7%20TS%20%C2%B7%20JS%20%C2%B7%20C%2B%2B%20%C2%B7%20Kotlin-00e5ff?style=for-the-badge&labelColor=020420" alt="Languages" /></a>
 <a name="noop"><img src="https://img.shields.io/badge/EDUCATION-BS%20AI%20%40%20UMT-8a4dff?style=for-the-badge&labelColor=020420" alt="Education" /></a>
 <a name="noop"><img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Internships%20%26%20Collab-00ff88?style=for-the-badge&labelColor=020420" alt="Open" /></a>
