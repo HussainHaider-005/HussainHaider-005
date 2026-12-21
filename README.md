@@ -78,8 +78,8 @@ class HussainHaider:
 | 7 | 🎬 **FlixNexus** | Movie discovery · smart recommendations · trailers | React, TypeScript, Vite | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-E50914?style=flat-square&labelColor=0a0a1a)](https://flix-nexus.vercel.app/) |
 | 8 | 🍔 **Malang Smash** | Live cart · reviews · WhatsApp ordering | React, TypeScript, Supabase | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-e8462d?style=flat-square&labelColor=0a0a1a)](https://malang-smash.vercel.app/) |
 | 9 | 📱 **Phone Storage Cleaner** | Clean, organize & free up phone storage | React, TypeScript, Vite | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-22c55e?style=flat-square&labelColor=0a0a1a)](https://phonestoragecleaner.vercel.app/) |
-| 10 | 🚪 **Escape the Internet** | 3-level browser escape room · 5-minute timer across levels · touch & keyboard support | HTML, CSS, JS | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-f43f5e?style=flat-square&labelColor=0a0a1a)](https://escape-internet.netlify.app/) |
-| 11 | 💊 **CureLedger** | Pharmaceutical batch tracking · supply-chain custody history verification | Web App | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-0ea5e9?style=flat-square&labelColor=0a0a1a)](https://ledger-cure.vercel.app/) |
+| 10 | 🚪 **Escape the Internet** | 3-level browser escape room · timed puzzles | HTML5, CSS3, JS | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-f43f5e?style=flat-square&labelColor=0a0a1a)](https://escape-internet.netlify.app/) |
+| 11 | 💊 **CureLedger** | Pharma batch tracking · supply-chain verification | HTML5, CSS3, JS | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-0ea5e9?style=flat-square&labelColor=0a0a1a)](https://ledger-cure.vercel.app/) |
 
 </div>
 
@@ -91,7 +91,7 @@ class HussainHaider:
 
 | Certification / Achievement | Source |
 |---|---|
-| 🤖 Machine Learning — Technoverse 5.0 (Certificate of Participation, 27-28 Nov 2026) | ACM CUI Lahore · COMSATS University Islamabad, Lahore Campus |
+| 📊 Machine Learning — Technoverse 5.0 | CUI Lahore |
 | 🖥️ AWS, Cloud Computing & AI Applications Workshop | UMT Lahore |
 | 🤖 Microsoft Copilot & Emerging Trends Workshop | UMT Lahore |
 | 🚀 AI-Powered Learning Workshop — Exploring Future Technologies | UMT Lahore |
@@ -172,7 +172,7 @@ class HussainHaider:
 
 **© Hussain Haider · All rights reserved**
 
-This profile is shared for **portfolio and demo purposes only**
+This profile is shared for **portfolio purposes only**
 
 Do not copy, modify or reuse without **written permission**
 
