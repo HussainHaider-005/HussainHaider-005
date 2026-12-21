@@ -69,17 +69,17 @@ class HussainHaider:
 
 | # | Project | Highlight | Stack | Live |
 |:--|:--------|:----------|:------|:-----|
-| 1 | 🤖 **Kryton AI** | AI excuse generator · 4 tones · Gemini API | HTML, JS, Gemini API | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-00f5ff?style=flat-square&labelColor=0a0a1a)](https://kryton-ai-excuse-generator.vercel.app/) |
-| 2 | 🚪 **Escape the Internet** | 3-level browser escape room · timed puzzles | HTML5, CSS3, JS | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-f43f5e?style=flat-square&labelColor=0a0a1a)](https://escape-internet.netlify.app/) |
-| 3 | 🎬 **FlixNexus** | Movie discovery · smart recommendations · trailers | React, TypeScript, Vite | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-E50914?style=flat-square&labelColor=0a0a1a)](https://flix-nexus.vercel.app/) |
-| 4 | 🧠 **LogixAI** | RAG-based document intelligence · 500+ page PDFs · 5 languages | React, TypeScript, Supabase, Groq | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-4D96FF?style=flat-square&labelColor=0a0a1a)](https://logix-ai-document-intelligence.vercel.app/) |
-| 5 | 🍔 **Malang Smash** | Live cart · reviews · WhatsApp ordering | React, TypeScript, Supabase | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-e8462d?style=flat-square&labelColor=0a0a1a)](https://malang-smash.vercel.app/) |
-| 6 | 💊 **CureLedger** | Pharma batch tracking · supply-chain verification | HTML5, CSS3, JS | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-0ea5e9?style=flat-square&labelColor=0a0a1a)](https://ledger-cure.vercel.app/) |
+| 1 | 🧠 **LogixAI** | RAG-based document intelligence · 500+ page PDFs · 5 languages | React, TypeScript, Supabase, Groq | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-4D96FF?style=flat-square&labelColor=0a0a1a)](https://logix-ai-document-intelligence.vercel.app/) |
+| 2 | 🤖 **Kryton AI** | AI excuse generator · 4 tones · Gemini API | HTML, JS, Gemini API | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-00f5ff?style=flat-square&labelColor=0a0a1a)](https://kryton-ai-excuse-generator.vercel.app/) |
+| 3 | 💊 **CureLedger** | Pharma batch tracking · supply-chain verification | HTML5, CSS3, JS | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-0ea5e9?style=flat-square&labelColor=0a0a1a)](https://ledger-cure.vercel.app/) |
+| 4 | 🎬 **FlixNexus** | Movie discovery · smart recommendations · trailers | React, TypeScript, Vite | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-E50914?style=flat-square&labelColor=0a0a1a)](https://flix-nexus.vercel.app/) |
+| 5 | 🚪 **Escape the Internet** | 3-level browser escape room · timed puzzles | HTML5, CSS3, JS | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-f43f5e?style=flat-square&labelColor=0a0a1a)](https://escape-internet.netlify.app/) |
+| 6 | 🍔 **Malang Smash** | Live cart · reviews · WhatsApp ordering | React, TypeScript, Supabase | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-e8462d?style=flat-square&labelColor=0a0a1a)](https://malang-smash.vercel.app/) |
 | 7 | 👔 **House of Qalandar** | Premium unstitched menswear storefront · WhatsApp checkout | Next.js, React, Tailwind, TS | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-c9a24b?style=flat-square&labelColor=0a0a1a)](https://house-of-qalandar.netlify.app/) |
 | 8 | 📱 **Phone Storage Cleaner** | Clean, organize & free up phone storage | React, TypeScript, Vite | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-22c55e?style=flat-square&labelColor=0a0a1a)](https://phonestoragecleaner.vercel.app/) |
-| 9 | 🎲 **Ludo Strike** | Classic Ludo · 2-4 players · animated 3D dice | HTML5, CSS3, JS | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-8e2de2?style=flat-square&labelColor=0a0a1a)](https://ludo-strike-project.vercel.app/) |
-| 10 | ☕ **Cafe Cloud** | Multi-page responsive coffee shop site | HTML5, CSS3 | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-c9711a?style=flat-square&labelColor=0a0a1a)](https://cafecloud-seven.vercel.app/) |
-| 11 | 🏃 **Neon Runner** | Synthwave endless runner · 3 difficulty modes | HTML5, JS, Canvas | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-05d9e8?style=flat-square&labelColor=0a0a1a)](https://neon-runner-grid-protocol.netlify.app/) |
+| 9 | 🏃 **Neon Runner** | Synthwave endless runner · 3 difficulty modes | HTML5, JS, Canvas | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-05d9e8?style=flat-square&labelColor=0a0a1a)](https://neon-runner-grid-protocol.netlify.app/) |
+| 10 | 🎲 **Ludo Strike** | Classic Ludo · 2-4 players · animated 3D dice | HTML5, CSS3, JS | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-8e2de2?style=flat-square&labelColor=0a0a1a)](https://ludo-strike-project.vercel.app/) |
+| 11 | ☕ **Cafe Cloud** | Multi-page responsive coffee shop site | HTML5, CSS3 | [![TRY LIVE](https://img.shields.io/badge/%F0%9F%94%97-TRY%20LIVE-c9711a?style=flat-square&labelColor=0a0a1a)](https://cafecloud-seven.vercel.app/) |
 
 </div>
 
@@ -91,12 +91,12 @@ class HussainHaider:
 
 | Certification / Achievement | Source |
 |---|---|
-| 🎖️ ISSB Cadet — Leadership & Strategic Training | Defense Academy |
-| 🤖 Microsoft Copilot & Emerging Trends Workshop | UMT Lahore |
-| 🖥️ AWS, Cloud Computing & AI Applications Workshop | UMT Lahore |
 | 🚀 AI-Powered Learning Workshop — Exploring Future Technologies | UMT Lahore |
-| 🎨 Freelancing & Graphic Designing Course | Jinnah College |
 | 📊 Machine Learning — Technoverse 5.0 | CUI Lahore |
+| 🖥️ AWS, Cloud Computing & AI Applications Workshop | UMT Lahore |
+| 🤖 Microsoft Copilot & Emerging Trends Workshop | UMT Lahore |
+| 🎖️ ISSB Cadet — Leadership & Strategic Training | Defense Academy |
+| 🎨 Freelancing & Graphic Designing Course | Jinnah College |
 
 </div>
 
